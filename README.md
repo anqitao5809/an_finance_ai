@@ -1,6 +1,9 @@
 # AnFinance
 AnFinance is a personal, AI-powered financial dashboard that automates the worst part of tracking your budget: manual categorization. Instead of building more than tolerable text-matching rules for every single merchant, this website  uses ML embeddings to understand what category a transaction belongs to and automatically sorts it into the right bucket.
-(Image placeholder — I will attach an awesome screenshot of the dashboard here later!)
+
+![1](https://github.com/anqitao5809/an_finance_ai/blob/main/images/Screenshot%202026-07-06%20113840.png)
+
+![2](https://github.com/anqitao5809/an_finance_ai/blob/main/images/Screenshot%202026-07-06%20111818.png)
 
 ## 🚀 What It Does
 ### Smart CSV Parsing
